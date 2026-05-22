@@ -1,8 +1,14 @@
-# Edge Downloader
+<div align="center">
+  <img src="https://raw.githubusercontent.com/d0x-dev/Edge/main/app/src/main/ic_launcher-playstore.png" width="200" />
+  <h1>Edge Downloader</h1>
+  <p>A fully-featured, beautifully designed open-source video downloader application for Android.</p>
+</div>
 
-![Edge Downloader Banner](https://via.placeholder.com/1200x400?text=Edge+Downloader)
-
-Edge Downloader is a fully-featured, beautifully designed open-source video downloader application for Android. Built with Jetpack Compose and modern Android architecture, Edge Downloader empowers users to seamlessly extract and download high-quality media streams right from their mobile devices.
+<p align="center">
+  <a href="https://darkboy.pro"><img src="https://img.shields.io/badge/Website-darkboy.pro-blue?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" /></a>
+  <a href="https://instagram.com/dark__336"><img src="https://img.shields.io/badge/Instagram-dark__336-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://t.me/songpy"><img src="https://img.shields.io/badge/Telegram-songpy-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" /></a>
+</p>
 
 ## ✨ Features
 
@@ -20,6 +26,18 @@ Edge Downloader is a fully-featured, beautifully designed open-source video down
 - [Android Studio](https://developer.android.com/studio) (Koala or newer recommended)
 - Java 17+
 - Android SDK 34+
+
+### Installation & Cloning
+
+You can easily clone the project repository using Git:
+
+```bash
+# Clone the repository
+git clone https://github.com/d0x-dev/Edge.git
+
+# Navigate into the project directory
+cd Edge
+```
 
 ### Build Instructions
 
@@ -44,17 +62,11 @@ The output APKs will be located in: `app/build/outputs/apk/`
 
 ## 👨‍💻 About the Developer
 
-This application is proudly developed and maintained by **Dark**. 
-
-Connect with me and see more of my work:
-
-- 📱 **Telegram:** [t.me/songpy](https://t.me/songpy)
-- 📸 **Instagram:** [@dark__336](https://instagram.com/dark__336)
-- 🌐 **Website:** [darkboy.pro](https://darkboy.pro)
+This application is proudly developed and maintained by **Dark**. Reach out via the links in the banner above!
 
 ## 📦 Releases
 
-Pre-compiled APKs are available on the [Releases page](../../releases). 
+Pre-compiled signed APKs are available on the [Releases page](../../releases). 
 We provide both **ARM64** and **Universal** builds to ensure maximum compatibility across all Android devices.
 
 ## 📄 License

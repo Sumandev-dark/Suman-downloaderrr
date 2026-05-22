@@ -52,8 +52,18 @@ android {
         }
     }
 
+    signingConfigs {
+        create("release") {
+            storeFile = file("C:/sign/flaggy.jks")
+            storePassword = "Dark@336"
+            keyAlias = "key0"
+            keyPassword = "Dark@336"
+        }
+    }
+
     buildTypes {
         release {
+            signingConfig = signingConfigs.getByName("release")
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(
